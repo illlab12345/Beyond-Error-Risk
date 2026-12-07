@@ -95,7 +95,9 @@ def _fail(name: str, detail: str) -> CheckResult:
 
 
 def _check_unit_tests() -> CheckResult:
-    suite = unittest.defaultTestLoader.discover(str(ROOT / "tests"))
+    # Nested discovery must not reuse the outer loader's cached top-level path.
+    # This is particularly important for Windows/Python 3.10 temporary checkouts.
+    suite = unittest.TestLoader().discover(str(ROOT / "tests"), top_level_dir=str(ROOT))
     suite = _exclude_self_referential_tests(suite)
     result = unittest.TextTestRunner(verbosity=0).run(suite)
     if result.wasSuccessful():

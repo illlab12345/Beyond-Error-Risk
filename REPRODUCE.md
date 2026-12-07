@@ -51,7 +51,7 @@ From a disposable checkout, the original `run_multi_verifier_subset.py`, `run_pe
 - Paper tables: `results/paper_acceptance/reviewer_response/artifacts/tables/`
 - SVG sources: `results/paper_acceptance/reviewer_response/artifacts/figures/`
 
-The exact publication plot builder required older intermediate files that were absent even from the submission archive. Its Windows-specific screenshot helper and obsolete all-stage validator have been removed from the public entry points. The supplied SVG sources and table CSV/Markdown/TeX files are retained; the numerical wrapper does **not** promise to regenerate the publication layout or old PNG exports. No nonexistent output is described as reproducible.
+The exact publication plot builder required older intermediate files absent even from the submission archive. Its source is retained in `scripts/legacy/build_publication_artifacts.py` with explicit prerequisite checks. A supported portable plotting path is `python scripts/plot_results.py` after installing `requirements-plot.txt`; it exports new layouts from supplied evidence, not exact paper layouts. See [plotting documentation](docs/PLOTTING.md). The numerical wrapper does not regenerate the old PNG exports or exact publication layout.
 
 The live model-call collection script was not included in the original archive. This release can replay/evaluate its supplied actions, but cannot independently recollect them from hosted APIs. Original dataset hashes are recorded in the release manifest.
 

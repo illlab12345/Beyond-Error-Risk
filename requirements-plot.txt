@@ -1,0 +1,2 @@
+# Optional: numerical experiments still require only the standard library.
+matplotlib>=3.7

@@ -8,7 +8,7 @@
     {
       "path": ".github/workflows/ci.yml",
       "bytes": 519,
-      "sha256": "1c1375eb369d6a55a0564a0c183202d1178d00adb3e7e4c0a97d21116d781022"
+      "sha256": "22efe6f8d40d900089de5afb6495fb5ffd5eac0b3ecb293f3f0ce0cc3d448c61"
     },
     {
       "path": ".gitignore",
@@ -27,13 +27,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 4409,
-      "sha256": "277e1ef204669ba093cbc42c0a1aa7c512f377898d856cbc20af696d8e90229f"
+      "bytes": 4987,
+      "sha256": "58fc8dc6d6ac3f2ca6476c338e2341b93faaf2162982753725622bbaffddc43a"
     },
     {
       "path": "REPRODUCE.md",
-      "bytes": 4469,
-      "sha256": "4c9b9f5ed3ba8b7ed8e1708f2f1e96ce912ce6932e3745257af22a7ba00c23c3"
+      "bytes": 4548,
+      "sha256": "d908e5b7f0dd6ed3c39c7c784a687c6bbf4f1f15d09aef266d2726e9b0c26ed5"
     },
     {
       "path": "configs/tool_registry.json",
@@ -116,6 +116,11 @@
       "sha256": "2348ea4ee84396828b1271f807b12e3a3c149750e9b37a6c9995538aca0b3efa"
     },
     {
+      "path": "docs/PLOTTING.md",
+      "bytes": 1948,
+      "sha256": "3313c9a89cbde16c83ec7ae6b0a4ee934a249ec2e3057528e8636c1345fab58a"
+    },
+    {
       "path": "docs/PROTOCOL.md",
       "bytes": 2527,
       "sha256": "b468b2a65f410ad2e695891fc12c692dba1dc7bd9f30ebd976907da98ca4eb89"
@@ -127,8 +132,8 @@
     },
     {
       "path": "docs/RELEASE_NOTES.md",
-      "bytes": 2706,
-      "sha256": "ee3dd099ea75f334cfa97badf4e4ef20e3c42b54f3d3893d694bfe29c470d106"
+      "bytes": 2971,
+      "sha256": "648ac4c08afc0839b7efef1b60b8186515c49d114148f075fd837b4f02e70411"
     },
     {
       "path": "pyproject.toml",
@@ -377,8 +382,13 @@
     },
     {
       "path": "r2ctrl/validation/stage0.py",
-      "bytes": 17826,
-      "sha256": "d63bfbb8af45253d5c979a10f56bd542e7d2b5460c0086b499d9bc549ac2fbff"
+      "bytes": 18008,
+      "sha256": "786c53460433b18f403d3893e64326a84c81ca29d9f088baa0fe7f133b023f9d"
+    },
+    {
+      "path": "requirements-plot.txt",
+      "bytes": 91,
+      "sha256": "ad06d940d7b592c923604896c197926d44e090516d34a7b5f672f8a09dd9b065"
     },
     {
       "path": "requirements.txt",
@@ -574,6 +584,16 @@
       "path": "scripts/audit_paper_split.py",
       "bytes": 4814,
       "sha256": "9da7400af3ffd22c403434f6943b526bf11a6fd3d5664858b613e8ff2e1e876b"
+    },
+    {
+      "path": "scripts/legacy/build_publication_artifacts.py",
+      "bytes": 59653,
+      "sha256": "fe60323754034d56c98a9e15a8beecb9f07edee13b938b80baf0690bbf9b65ed"
+    },
+    {
+      "path": "scripts/plot_results.py",
+      "bytes": 5669,
+      "sha256": "1757ff993cf24ece8487b8c248eb1c36b3389fbe36daa50ada34fd1921e8bdbe"
     },
     {
       "path": "scripts/release_manifest.py",

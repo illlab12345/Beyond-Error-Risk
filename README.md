@@ -20,6 +20,15 @@ The test and reproduction wrappers use temporary checkouts so generated files do
 
 An optional editable installation is available with `python -m pip install -e .`. Run experiments from the source checkout: the registries and archived datasets are repository-relative resources. Standalone wheel deployment is not supported.
 
+## Plotting
+
+```bash
+python -m pip install -r requirements-plot.txt
+python scripts/plot_results.py --output outputs/figures
+```
+
+The optional Matplotlib entry point generates main-policy and budget-diagnostic figures in SVG, PDF and PNG, plus plotted CSV values. It uses the archived records and creates new layouts, not exact copies of the paper's Figure 2/3. The original SVG sources remain in `results/.../artifacts/figures/`; the original layout-building source is retained in `scripts/legacy/` with explicit missing-input checks. See [plotting details](docs/PLOTTING.md).
+
 ## Repository map
 
 | Path | Purpose |
