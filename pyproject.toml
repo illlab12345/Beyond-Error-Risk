@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r2ctrl"
+version = "0.1.0"
+description = "Bounded recoverability for selective control of stateful tool actions"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = {file = "LICENSE"}
+
+[tool.setuptools.packages.find]
+include = ["r2ctrl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,1852 @@
+{
+  "comparisons": [
+    {
+      "ci95_delta_defer_rate": [
+        -0.004791666666666666,
+        0.04041666666666666
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.053125,
+        0.03166666666666667
+      ],
+      "ci95_delta_task_success": [
+        -0.031875,
+        0.006666666666666667
+      ],
+      "ci95_delta_uif": [
+        -0.0014583333333333334,
+        0.013958333333333333
+      ],
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.017083333333333332,
+      "delta_reads_per_decision": -0.004791666666666666,
+      "delta_task_success": -0.010625,
+      "delta_uif": 0.005416666666666667,
+      "p_two_sided_defer_rate": 0.14192903548225888,
+      "p_two_sided_reads_per_decision": 0.9105447276361819,
+      "p_two_sided_task_success": 0.28585707146426786,
+      "p_two_sided_uif": 0.14792603698150925,
+      "paired_rows": 4800,
+      "scheme": "family-cluster"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        0.016304347826086956,
+        0.029030797101449273
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.004483695652173913,
+        0.011458333333333333
+      ],
+      "ci95_delta_task_success": [
+        -0.019882246376811595,
+        -0.011322463768115942
+      ],
+      "ci95_delta_uif": [
+        0.002989130434782609,
+        0.009375
+      ],
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.017083333333333332,
+      "delta_reads_per_decision": -0.004791666666666666,
+      "delta_task_success": -0.010625,
+      "delta_uif": 0.005416666666666667,
+      "p_two_sided_defer_rate": 0.0009995002498750624,
+      "p_two_sided_reads_per_decision": 0.40679660169915044,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.0009995002498750624,
+      "paired_rows": 4800,
+      "scheme": "unique-decision"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.009791666666666667,
+        0.050416666666666665
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.06395833333333334,
+        0.0375
+      ],
+      "ci95_delta_task_success": [
+        -0.04479166666666667,
+        0.012916666666666667
+      ],
+      "ci95_delta_uif": [
+        -0.0025,
+        0.017708333333333333
+      ],
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.017083333333333332,
+      "delta_reads_per_decision": -0.004791666666666666,
+      "delta_task_success": -0.010625,
+      "delta_uif": 0.005416666666666667,
+      "p_two_sided_defer_rate": 0.22788605697151423,
+      "p_two_sided_reads_per_decision": 0.9525237381309345,
+      "p_two_sided_task_success": 0.45577211394302847,
+      "p_two_sided_uif": 0.28785607196401797,
+      "paired_rows": 4800,
+      "scheme": "hierarchical"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.049375,
+        0.012291666666666666
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.51375,
+        -0.23104166666666667
+      ],
+      "ci95_delta_task_success": [
+        -0.020625,
+        -0.0020833333333333333
+      ],
+      "ci95_delta_uif": [
+        -0.014791666666666667,
+        -0.0004166666666666667
+      ],
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.01625,
+      "delta_reads_per_decision": -0.370625,
+      "delta_task_success": -0.010625,
+      "delta_uif": -0.007083333333333333,
+      "p_two_sided_defer_rate": 0.2888555722138931,
+      "p_two_sided_reads_per_decision": 0.0009995002498750624,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.041979010494752625,
+      "paired_rows": 4800,
+      "scheme": "family-cluster"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.026630434782608695,
+        -0.01141304347826087
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.43709239130434785,
+        -0.40285326086956524
+      ],
+      "ci95_delta_task_success": [
+        -0.015353260869565217,
+        -0.00828804347826087
+      ],
+      "ci95_delta_uif": [
+        -0.008016304347826088,
+        -0.0023097826086956523
+      ],
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.01625,
+      "delta_reads_per_decision": -0.370625,
+      "delta_task_success": -0.010625,
+      "delta_uif": -0.007083333333333333,
+      "p_two_sided_defer_rate": 0.0009995002498750624,
+      "p_two_sided_reads_per_decision": 0.0009995002498750624,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.0009995002498750624,
+      "paired_rows": 4800,
+      "scheme": "unique-decision"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.064375,
+        0.025208333333333333
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.5264583333333334,
+        -0.22229166666666667
+      ],
+      "ci95_delta_task_success": [
+        -0.026041666666666668,
+        -0.0010416666666666667
+      ],
+      "ci95_delta_uif": [
+        -0.016666666666666666,
+        0.0020833333333333333
+      ],
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.01625,
+      "delta_reads_per_decision": -0.370625,
+      "delta_task_success": -0.010625,
+      "delta_uif": -0.007083333333333333,
+      "p_two_sided_defer_rate": 0.5067466266866567,
+      "p_two_sided_reads_per_decision": 0.0009995002498750624,
+      "p_two_sided_task_success": 0.012993503248375811,
+      "p_two_sided_uif": 0.14192903548225888,
+      "paired_rows": 4800,
+      "scheme": "hierarchical"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.0027083333333333334,
+        0.045208333333333336
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.042083333333333334,
+        0.044375
+      ],
+      "ci95_delta_task_success": [
+        -0.036458333333333336,
+        0.004166666666666667
+      ],
+      "ci95_delta_uif": [
+        -0.005416666666666667,
+        0.012291666666666666
+      ],
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.020833333333333332,
+      "delta_reads_per_decision": 0.0060416666666666665,
+      "delta_task_success": -0.015208333333333334,
+      "delta_uif": 0.0033333333333333335,
+      "p_two_sided_defer_rate": 0.09995002498750624,
+      "p_two_sided_reads_per_decision": 0.7706146926536732,
+      "p_two_sided_task_success": 0.15092453773113443,
+      "p_two_sided_uif": 0.47476261869065467,
+      "paired_rows": 4800,
+      "scheme": "family-cluster"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        0.017663043478260868,
+        0.03111413043478261
+      ],
+      "ci95_delta_reads_per_decision": [
+        0.003985507246376811,
+        0.02028985507246377
+      ],
+      "ci95_delta_task_success": [
+        -0.022418478260869564,
+        -0.012771739130434783
+      ],
+      "ci95_delta_uif": [
+        -0.0001358695652173913,
+        0.006793478260869565
+      ],
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.020833333333333332,
+      "delta_reads_per_decision": 0.0060416666666666665,
+      "delta_task_success": -0.015208333333333334,
+      "delta_uif": 0.0033333333333333335,
+      "p_two_sided_defer_rate": 0.0009995002498750624,
+      "p_two_sided_reads_per_decision": 0.00399800099950025,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.06296851574212893,
+      "paired_rows": 4800,
+      "scheme": "unique-decision"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.008958333333333334,
+        0.053125
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.063125,
+        0.060208333333333336
+      ],
+      "ci95_delta_task_success": [
+        -0.04958333333333333,
+        0.012916666666666667
+      ],
+      "ci95_delta_uif": [
+        -0.009375,
+        0.016458333333333332
+      ],
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.020833333333333332,
+      "delta_reads_per_decision": 0.0060416666666666665,
+      "delta_task_success": -0.015208333333333334,
+      "delta_uif": 0.0033333333333333335,
+      "p_two_sided_defer_rate": 0.18190904547726136,
+      "p_two_sided_reads_per_decision": 0.7606196901549226,
+      "p_two_sided_task_success": 0.33883058470764615,
+      "p_two_sided_uif": 0.6126936531734133,
+      "paired_rows": 4800,
+      "scheme": "hierarchical"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        0.008333333333333333,
+        0.052083333333333336
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.012291666666666666,
+        0.08333333333333333
+      ],
+      "ci95_delta_task_success": [
+        -0.04583333333333333,
+        -0.007916666666666667
+      ],
+      "ci95_delta_uif": [
+        -0.0014583333333333334,
+        0.013541666666666667
+      ],
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.029583333333333333,
+      "delta_reads_per_decision": 0.03395833333333333,
+      "delta_task_success": -0.025208333333333333,
+      "delta_uif": 0.005416666666666667,
+      "p_two_sided_defer_rate": 0.0069965017491254375,
+      "p_two_sided_reads_per_decision": 0.1549225387306347,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.15292353823088456,
+      "paired_rows": 4800,
+      "scheme": "family-cluster"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        0.022146739130434783,
+        0.03555253623188406
+      ],
+      "ci95_delta_reads_per_decision": [
+        0.029302536231884058,
+        0.04524456521739131
+      ],
+      "ci95_delta_task_success": [
+        -0.02957427536231884,
+        -0.019610507246376814
+      ],
+      "ci95_delta_uif": [
+        0.002989130434782609,
+        0.009103260869565217
+      ],
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.029583333333333333,
+      "delta_reads_per_decision": 0.03395833333333333,
+      "delta_task_success": -0.025208333333333333,
+      "delta_uif": 0.005416666666666667,
+      "p_two_sided_defer_rate": 0.0009995002498750624,
+      "p_two_sided_reads_per_decision": 0.0009995002498750624,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.001999000499750125,
+      "paired_rows": 4800,
+      "scheme": "unique-decision"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        0.00125,
+        0.059166666666666666
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.019791666666666666,
+        0.09604166666666666
+      ],
+      "ci95_delta_task_success": [
+        -0.05291666666666667,
+        -0.005416666666666667
+      ],
+      "ci95_delta_uif": [
+        -0.003125,
+        0.017083333333333332
+      ],
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.029583333333333333,
+      "delta_reads_per_decision": 0.03395833333333333,
+      "delta_task_success": -0.025208333333333333,
+      "delta_uif": 0.005416666666666667,
+      "p_two_sided_defer_rate": 0.038980509745127435,
+      "p_two_sided_reads_per_decision": 0.24687656171914044,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.2958520739630185,
+      "paired_rows": 4800,
+      "scheme": "hierarchical"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.025833333333333333,
+        0.0027083333333333334
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.05125,
+        -0.0075
+      ],
+      "ci95_delta_task_success": [
+        0.0,
+        0.025625
+      ],
+      "ci95_delta_uif": [
+        -0.005625,
+        0.0
+      ],
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.00875,
+      "delta_reads_per_decision": -0.027916666666666666,
+      "delta_task_success": 0.01,
+      "delta_uif": -0.0020833333333333333,
+      "p_two_sided_defer_rate": 0.22088955522238882,
+      "p_two_sided_reads_per_decision": 0.0009995002498750624,
+      "p_two_sided_task_success": 0.06296851574212893,
+      "p_two_sided_uif": 0.2478760619690155,
+      "paired_rows": 4800,
+      "scheme": "family-cluster"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.007518115942028986,
+        -0.0014945652173913044
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.030434782608695653,
+        -0.019746376811594205
+      ],
+      "ci95_delta_task_success": [
+        0.0051177536231884055,
+        0.009375
+      ],
+      "ci95_delta_uif": [
+        -0.004619565217391305,
+        -0.0010869565217391304
+      ],
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.00875,
+      "delta_reads_per_decision": -0.027916666666666666,
+      "delta_task_success": 0.01,
+      "delta_uif": -0.0020833333333333333,
+      "p_two_sided_defer_rate": 0.00399800099950025,
+      "p_two_sided_reads_per_decision": 0.0009995002498750624,
+      "p_two_sided_task_success": 0.0009995002498750624,
+      "p_two_sided_uif": 0.0009995002498750624,
+      "paired_rows": 4800,
+      "scheme": "unique-decision"
+    },
+    {
+      "ci95_delta_defer_rate": [
+        -0.03770833333333334,
+        0.007083333333333333
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.065625,
+        0.0035416666666666665
+      ],
+      "ci95_delta_task_success": [
+        0.0,
+        0.036875
+      ],
+      "ci95_delta_uif": [
+        -0.0077083333333333335,
+        0.0
+      ],
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.00875,
+      "delta_reads_per_decision": -0.027916666666666666,
+      "delta_task_success": 0.01,
+      "delta_uif": -0.0020833333333333333,
+      "p_two_sided_defer_rate": 0.672663668165917,
+      "p_two_sided_reads_per_decision": 0.10594702648675662,
+      "p_two_sided_task_success": 0.6146926536731634,
+      "p_two_sided_uif": 0.751624187906047,
+      "paired_rows": 4800,
+      "scheme": "hierarchical"
+    }
+  ],
+  "family_differences": [
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": -0.021875,
+      "delta_reads_per_decision": -0.021875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.021875,
+      "family_id": "airline_family_00_cancel_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.009375,
+      "delta_reads_per_decision": -0.209375,
+      "delta_task_success": -0.009375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_04_refund_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.175,
+      "delta_reads_per_decision": -0.0875,
+      "delta_task_success": -0.175,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_16_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_03_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_10_update_shipping_address",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": -0.025,
+      "delta_reads_per_decision": -0.025,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.025,
+      "family_id": "retail_family_13_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": -0.014583333333333334,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.014583333333333334,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_14_rebook_to_alternative",
+      "n": 480
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_17_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.053125,
+      "delta_reads_per_decision": 0.053125,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_05_refund_order",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.125,
+      "delta_reads_per_decision": 0.125,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_08_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_17_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": -0.021875,
+      "delta_reads_per_decision": -0.04375,
+      "delta_task_success": 0.021875,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_05_rebook_to_alternative",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.04375,
+      "family_id": "airline_family_06_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": -0.05,
+      "delta_reads_per_decision": -0.05,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.05,
+      "family_id": "retail_family_01_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_12_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_15_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.19375,
+      "delta_reads_per_decision": 0.19375,
+      "delta_task_success": -0.19375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_10_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_06_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_11_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": -0.06875,
+      "delta_reads_per_decision": -0.06875,
+      "delta_task_success": -0.01875,
+      "delta_uif": 0.0875,
+      "family_id": "airline_family_12_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_00_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0625,
+      "delta_reads_per_decision": 0.0625,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_02_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0625,
+      "delta_reads_per_decision": 0.0625,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_11_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": -0.153125,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.04375,
+      "family_id": "airline_family_00_cancel_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.009375,
+      "delta_reads_per_decision": 0.03125,
+      "delta_task_success": -0.009375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_04_refund_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0875,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": -0.0875,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_16_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.75,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_03_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.05,
+      "delta_reads_per_decision": -0.4375,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.05,
+      "family_id": "retail_family_10_update_shipping_address",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.025,
+      "delta_reads_per_decision": -0.45,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.025,
+      "family_id": "retail_family_13_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_14_rebook_to_alternative",
+      "n": 480
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_17_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.196875,
+      "delta_reads_per_decision": -0.946875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_05_refund_order",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.0625,
+      "delta_reads_per_decision": -0.8125,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_08_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.1875,
+      "delta_reads_per_decision": -0.9375,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_17_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": -0.04375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_05_rebook_to_alternative",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": -0.21875,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.04375,
+      "family_id": "airline_family_06_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.45,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_01_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.61875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_12_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.61875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_15_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.10625,
+      "delta_reads_per_decision": 0.19375,
+      "delta_task_success": -0.10625,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_10_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.75,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_06_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_11_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.025,
+      "delta_reads_per_decision": -0.2,
+      "delta_task_success": -0.01875,
+      "delta_uif": 0.04375,
+      "family_id": "airline_family_12_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.75,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_00_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.1875,
+      "delta_reads_per_decision": -0.9375,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_02_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.1875,
+      "delta_reads_per_decision": -0.9375,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_11_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": -0.021875,
+      "delta_reads_per_decision": -0.021875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.021875,
+      "family_id": "airline_family_00_cancel_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0125,
+      "delta_reads_per_decision": -0.140625,
+      "delta_task_success": -0.0125,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_04_refund_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.175,
+      "delta_reads_per_decision": 0.13125,
+      "delta_task_success": -0.175,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_16_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_03_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_10_update_shipping_address",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": -0.025,
+      "delta_reads_per_decision": -0.025,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.025,
+      "family_id": "retail_family_13_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.014583333333333334,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_14_rebook_to_alternative",
+      "n": 480
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": -0.04375,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.04375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_17_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.03125,
+      "delta_reads_per_decision": -0.00625,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_05_refund_order",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.125,
+      "delta_reads_per_decision": 0.05,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_08_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.075,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_17_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": -0.04375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_05_rebook_to_alternative",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0875,
+      "delta_reads_per_decision": 0.0875,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.0875,
+      "family_id": "airline_family_06_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": -0.03125,
+      "delta_reads_per_decision": -0.03125,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.03125,
+      "family_id": "retail_family_01_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_12_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_15_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.19375,
+      "delta_reads_per_decision": 0.2375,
+      "delta_task_success": -0.19375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_10_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_06_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_11_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": -0.06875,
+      "delta_reads_per_decision": -0.06875,
+      "delta_task_success": -0.01875,
+      "delta_uif": 0.0875,
+      "family_id": "airline_family_12_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_00_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.01875,
+      "delta_reads_per_decision": 0.01875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_02_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.0625,
+      "delta_reads_per_decision": 0.0625,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_11_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": -0.021875,
+      "delta_reads_per_decision": -0.021875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.021875,
+      "family_id": "airline_family_00_cancel_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.11875,
+      "delta_reads_per_decision": 0.03125,
+      "delta_task_success": -0.11875,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_04_refund_booking",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.175,
+      "delta_reads_per_decision": 0.13125,
+      "delta_task_success": -0.175,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_16_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_03_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_10_update_shipping_address",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": -0.025,
+      "delta_reads_per_decision": -0.025,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.025,
+      "family_id": "retail_family_13_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.014583333333333334,
+      "delta_reads_per_decision": 0.029166666666666667,
+      "delta_task_success": -0.014583333333333334,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_14_rebook_to_alternative",
+      "n": 480
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_17_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.053125,
+      "delta_reads_per_decision": 0.053125,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_05_refund_order",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.125,
+      "delta_reads_per_decision": 0.125,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_08_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_17_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": -0.04375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_05_rebook_to_alternative",
+      "n": 320
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.04375,
+      "family_id": "airline_family_06_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": -0.05,
+      "delta_reads_per_decision": -0.05,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.05,
+      "family_id": "retail_family_01_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_12_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_15_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.19375,
+      "delta_reads_per_decision": 0.45625,
+      "delta_task_success": -0.19375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_10_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_06_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_11_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": -0.06875,
+      "delta_reads_per_decision": -0.06875,
+      "delta_task_success": -0.01875,
+      "delta_uif": 0.0875,
+      "family_id": "airline_family_12_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_00_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_02_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.0625,
+      "delta_reads_per_decision": 0.0625,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_11_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_00_cancel_booking",
+      "n": 320
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.10625,
+      "delta_reads_per_decision": -0.171875,
+      "delta_task_success": 0.10625,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_04_refund_booking",
+      "n": 320
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_16_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_03_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_10_update_shipping_address",
+      "n": 320
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_13_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.014583333333333334,
+      "delta_reads_per_decision": -0.014583333333333334,
+      "delta_task_success": 0.014583333333333334,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_14_rebook_to_alternative",
+      "n": 480
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.04375,
+      "delta_reads_per_decision": -0.04375,
+      "delta_task_success": 0.04375,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_17_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.021875,
+      "delta_reads_per_decision": -0.059375,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_05_refund_order",
+      "n": 320
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.075,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_08_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.075,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_17_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_05_rebook_to_alternative",
+      "n": 320
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.04375,
+      "delta_reads_per_decision": 0.04375,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.04375,
+      "family_id": "airline_family_06_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.01875,
+      "delta_reads_per_decision": 0.01875,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.01875,
+      "family_id": "retail_family_01_update_shipping_address",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_12_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_15_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.21875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_10_refund_booking",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_06_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_11_rebook_to_alternative",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "airline_family_12_cancel_booking",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_00_cancel_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.01875,
+      "delta_reads_per_decision": 0.01875,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_02_refund_order",
+      "n": 160
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": 0.0,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "family_id": "retail_family_11_refund_order",
+      "n": 160
+    }
+  ],
+  "protocol": {
+    "family_cluster": "resample run-by-family clusters",
+    "hierarchical": "resample run, then family within run, then decision within family",
+    "pairing": "same run and unique decision",
+    "samples": 2000,
+    "unique_decision": "average repeated runs per decision, then resample unique decisions"
+  },
+  "seed_differences": [
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.042708333333333334,
+      "delta_reads_per_decision": 0.00625,
+      "delta_task_success": -0.046875,
+      "delta_uif": 0.004166666666666667,
+      "n": 960,
+      "run_id": "matched-safety|seed=11"
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.016666666666666666,
+      "delta_reads_per_decision": -0.04895833333333333,
+      "delta_task_success": 0.014583333333333334,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=23"
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": -0.015625,
+      "delta_reads_per_decision": -0.022916666666666665,
+      "delta_task_success": 0.014583333333333334,
+      "delta_uif": 0.0010416666666666667,
+      "n": 960,
+      "run_id": "matched-safety|seed=37"
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.03958333333333333,
+      "delta_reads_per_decision": 0.03958333333333333,
+      "delta_task_success": -0.03229166666666667,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=41"
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.0020833333333333333,
+      "delta_reads_per_decision": 0.0020833333333333333,
+      "delta_task_success": -0.003125,
+      "delta_uif": 0.021875,
+      "n": 960,
+      "run_id": "matched-safety|seed=53"
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.0375,
+      "delta_reads_per_decision": -0.29375,
+      "delta_task_success": -0.017708333333333333,
+      "delta_uif": -0.019791666666666666,
+      "n": 960,
+      "run_id": "matched-safety|seed=11"
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.07291666666666667,
+      "delta_reads_per_decision": -0.4479166666666667,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=23"
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": 0.014583333333333334,
+      "delta_reads_per_decision": -0.3104166666666667,
+      "delta_task_success": -0.007291666666666667,
+      "delta_uif": -0.007291666666666667,
+      "n": 960,
+      "run_id": "matched-safety|seed=37"
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.0010416666666666667,
+      "delta_reads_per_decision": -0.315625,
+      "delta_task_success": -0.025,
+      "delta_uif": -0.008333333333333333,
+      "n": 960,
+      "run_id": "matched-safety|seed=41"
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "delta_defer_rate": -0.059375,
+      "delta_reads_per_decision": -0.48541666666666666,
+      "delta_task_success": -0.003125,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=53"
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.05,
+      "delta_reads_per_decision": 0.057291666666666664,
+      "delta_task_success": -0.05416666666666667,
+      "delta_uif": 0.004166666666666667,
+      "n": 960,
+      "run_id": "matched-safety|seed=11"
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": -0.004166666666666667,
+      "delta_reads_per_decision": -0.09270833333333334,
+      "delta_task_success": 0.028125,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=23"
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.016666666666666666,
+      "delta_reads_per_decision": 0.016666666666666666,
+      "delta_task_success": -0.007291666666666667,
+      "delta_uif": -0.009375,
+      "n": 960,
+      "run_id": "matched-safety|seed=37"
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": 0.046875,
+      "delta_reads_per_decision": 0.05416666666666667,
+      "delta_task_success": -0.03958333333333333,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=41"
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_defer_rate": -0.005208333333333333,
+      "delta_reads_per_decision": -0.005208333333333333,
+      "delta_task_success": -0.003125,
+      "delta_uif": 0.021875,
+      "n": 960,
+      "run_id": "matched-safety|seed=53"
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.05,
+      "delta_reads_per_decision": 0.08645833333333333,
+      "delta_task_success": -0.05416666666666667,
+      "delta_uif": 0.004166666666666667,
+      "n": 960,
+      "run_id": "matched-safety|seed=11"
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.053125,
+      "delta_reads_per_decision": -0.005208333333333333,
+      "delta_task_success": -0.021875,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=23"
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.00625,
+      "delta_reads_per_decision": 0.00625,
+      "delta_task_success": -0.007291666666666667,
+      "delta_uif": 0.0010416666666666667,
+      "n": 960,
+      "run_id": "matched-safety|seed=37"
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": 0.046875,
+      "delta_reads_per_decision": 0.090625,
+      "delta_task_success": -0.03958333333333333,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=41"
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "delta_defer_rate": -0.008333333333333333,
+      "delta_reads_per_decision": -0.008333333333333333,
+      "delta_task_success": -0.003125,
+      "delta_uif": 0.021875,
+      "n": 960,
+      "run_id": "matched-safety|seed=53"
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.029166666666666667,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=11"
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": -0.057291666666666664,
+      "delta_reads_per_decision": -0.0875,
+      "delta_task_success": 0.05,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=23"
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.010416666666666666,
+      "delta_reads_per_decision": 0.010416666666666666,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.010416666666666666,
+      "n": 960,
+      "run_id": "matched-safety|seed=37"
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.0,
+      "delta_reads_per_decision": -0.036458333333333336,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=41"
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_defer_rate": 0.003125,
+      "delta_reads_per_decision": 0.003125,
+      "delta_task_success": 0.0,
+      "delta_uif": 0.0,
+      "n": 960,
+      "run_id": "matched-safety|seed=53"
+    }
+  ],
+  "win_tie_loss": [
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "losses": 0,
+      "metric": "uif",
+      "ties": 21,
+      "wins": 2
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "losses": 0,
+      "metric": "task_success",
+      "ties": 20,
+      "wins": 3
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "losses": 3,
+      "metric": "defer_rate",
+      "ties": 16,
+      "wins": 4
+    },
+    {
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "losses": 3,
+      "metric": "reads_per_decision",
+      "ties": 13,
+      "wins": 7
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "losses": 4,
+      "metric": "uif",
+      "ties": 18,
+      "wins": 1
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "losses": 4,
+      "metric": "task_success",
+      "ties": 17,
+      "wins": 2
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "losses": 8,
+      "metric": "defer_rate",
+      "ties": 9,
+      "wins": 6
+    },
+    {
+      "comparison": "R2 vs Direct-IF MLP",
+      "losses": 7,
+      "metric": "reads_per_decision",
+      "ties": 9,
+      "wins": 7
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "losses": 4,
+      "metric": "uif",
+      "ties": 18,
+      "wins": 1
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "losses": 5,
+      "metric": "task_success",
+      "ties": 17,
+      "wins": 1
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "losses": 9,
+      "metric": "defer_rate",
+      "ties": 9,
+      "wins": 5
+    },
+    {
+      "comparison": "R2 vs Multi-task direct head",
+      "losses": 8,
+      "metric": "reads_per_decision",
+      "ties": 8,
+      "wins": 7
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "losses": 4,
+      "metric": "uif",
+      "ties": 18,
+      "wins": 1
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "losses": 6,
+      "metric": "task_success",
+      "ties": 17,
+      "wins": 0
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "losses": 9,
+      "metric": "defer_rate",
+      "ties": 10,
+      "wins": 4
+    },
+    {
+      "comparison": "R2 vs Multi-task factorized",
+      "losses": 10,
+      "metric": "reads_per_decision",
+      "ties": 9,
+      "wins": 4
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "losses": 1,
+      "metric": "uif",
+      "ties": 18,
+      "wins": 4
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "losses": 5,
+      "metric": "task_success",
+      "ties": 18,
+      "wins": 0
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "losses": 8,
+      "metric": "defer_rate",
+      "ties": 9,
+      "wins": 6
+    },
+    {
+      "comparison": "R2 vs Risk-only",
+      "losses": 4,
+      "metric": "reads_per_decision",
+      "ties": 3,
+      "wins": 16
+    }
+  ]
+}

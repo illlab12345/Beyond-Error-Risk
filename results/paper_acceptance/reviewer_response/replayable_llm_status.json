@@ -1,0 +1,17 @@
+{
+  "collected_unique_decisions": 300,
+  "crossfit_runs": 6,
+  "domains": {
+    "airline": 156,
+    "retail": 144
+  },
+  "evaluated_unique_decisions": 300,
+  "models": {
+    "deepseek/deepseek-chat": 100,
+    "deepseek/deepseek-reasoner": 100,
+    "deepseek/deepseek-v4-flash": 100
+  },
+  "oracle_replay_mismatches": 0,
+  "run_level_policy_rows": 900,
+  "status": "complete"
+}

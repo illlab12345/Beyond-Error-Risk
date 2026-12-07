@@ -1,0 +1,494 @@
+{
+  "parameter_summary": [
+    {
+      "method": "Direct-IF + interactions",
+      "parameters_max": 199,
+      "parameters_mean": 195.6,
+      "parameters_min": 190
+    },
+    {
+      "method": "Direct-IF Logistic",
+      "parameters_max": 163,
+      "parameters_mean": 159.6,
+      "parameters_min": 154
+    },
+    {
+      "method": "Direct-IF MLP",
+      "parameters_max": 331,
+      "parameters_mean": 324.2,
+      "parameters_min": 313
+    },
+    {
+      "method": "Multi-task shared",
+      "parameters_max": 671,
+      "parameters_mean": 657.4,
+      "parameters_min": 635
+    },
+    {
+      "method": "R2",
+      "parameters_max": 326,
+      "parameters_mean": 319.2,
+      "parameters_min": 308
+    }
+  ],
+  "policy_summary": [
+    {
+      "commit_count": 4223,
+      "conditional_ifr": 0.08785223774567842,
+      "coverage": 0.8797916666666666,
+      "defer_rate": 0.12020833333333333,
+      "if_count": 371,
+      "method": "Direct-IF + interactions",
+      "n": 4800,
+      "reads_per_decision": 0.12604166666666666,
+      "task_success": 0.3333333333333333,
+      "uif": 0.07729166666666666,
+      "verify_rate": 0.12604166666666666
+    },
+    {
+      "commit_count": 4140,
+      "conditional_ifr": 0.09927536231884058,
+      "coverage": 0.8625,
+      "defer_rate": 0.1375,
+      "if_count": 411,
+      "method": "Direct-IF Logistic",
+      "n": 4800,
+      "reads_per_decision": 0.16291666666666665,
+      "task_success": 0.3202083333333333,
+      "uif": 0.085625,
+      "verify_rate": 0.16291666666666665
+    },
+    {
+      "commit_count": 4123,
+      "conditional_ifr": 0.0831918505942275,
+      "coverage": 0.8589583333333334,
+      "defer_rate": 0.14104166666666668,
+      "if_count": 343,
+      "method": "Direct-IF MLP",
+      "n": 4800,
+      "reads_per_decision": 0.199375,
+      "task_success": 0.32458333333333333,
+      "uif": 0.07145833333333333,
+      "verify_rate": 0.199375
+    },
+    {
+      "commit_count": 4300,
+      "conditional_ifr": 0.0944186046511628,
+      "coverage": 0.8958333333333334,
+      "defer_rate": 0.10416666666666667,
+      "if_count": 406,
+      "method": "Metadata-only",
+      "n": 4800,
+      "reads_per_decision": 0.35,
+      "task_success": 0.34208333333333335,
+      "uif": 0.08458333333333333,
+      "verify_rate": 0.35
+    },
+    {
+      "commit_count": 4186,
+      "conditional_ifr": 0.08432871476349738,
+      "coverage": 0.8720833333333333,
+      "defer_rate": 0.12791666666666668,
+      "if_count": 353,
+      "method": "Multi-task direct head",
+      "n": 4800,
+      "reads_per_decision": 0.17479166666666668,
+      "task_success": 0.33645833333333336,
+      "uif": 0.07354166666666667,
+      "verify_rate": 0.17479166666666668
+    },
+    {
+      "commit_count": 4211,
+      "conditional_ifr": 0.07979102350985515,
+      "coverage": 0.8772916666666667,
+      "defer_rate": 0.12270833333333334,
+      "if_count": 336,
+      "method": "Multi-task factorized",
+      "n": 4800,
+      "reads_per_decision": 0.16041666666666668,
+      "task_success": 0.3464583333333333,
+      "uif": 0.07,
+      "verify_rate": 0.16041666666666668
+    },
+    {
+      "commit_count": 4240,
+      "conditional_ifr": 0.09905660377358491,
+      "coverage": 0.8833333333333333,
+      "defer_rate": 0.11666666666666667,
+      "if_count": 420,
+      "method": "No arguments",
+      "n": 4800,
+      "reads_per_decision": 0.11875,
+      "task_success": 0.3329166666666667,
+      "uif": 0.0875,
+      "verify_rate": 0.11875
+    },
+    {
+      "commit_count": 4102,
+      "conditional_ifr": 0.12603607996099464,
+      "coverage": 0.8545833333333334,
+      "defer_rate": 0.14541666666666667,
+      "if_count": 517,
+      "method": "No tool identity",
+      "n": 4800,
+      "reads_per_decision": 0.17020833333333332,
+      "task_success": 0.3152083333333333,
+      "uif": 0.10770833333333334,
+      "verify_rate": 0.17020833333333332
+    },
+    {
+      "commit_count": 4115,
+      "conditional_ifr": 0.09356014580801944,
+      "coverage": 0.8572916666666667,
+      "defer_rate": 0.14270833333333333,
+      "if_count": 385,
+      "method": "No uncertainty",
+      "n": 4800,
+      "reads_per_decision": 0.17479166666666668,
+      "task_success": 0.325,
+      "uif": 0.08020833333333334,
+      "verify_rate": 0.17479166666666668
+    },
+    {
+      "commit_count": 4070,
+      "conditional_ifr": 0.0855036855036855,
+      "coverage": 0.8479166666666667,
+      "defer_rate": 0.15208333333333332,
+      "if_count": 348,
+      "method": "R2",
+      "n": 4800,
+      "reads_per_decision": 0.18270833333333333,
+      "task_success": 0.32229166666666664,
+      "uif": 0.0725,
+      "verify_rate": 0.18270833333333333
+    },
+    {
+      "commit_count": 4187,
+      "conditional_ifr": 0.09648913303080965,
+      "coverage": 0.8722916666666667,
+      "defer_rate": 0.12770833333333334,
+      "if_count": 404,
+      "method": "R2 canonical verifier",
+      "n": 4800,
+      "reads_per_decision": 0.174375,
+      "task_success": 0.328125,
+      "uif": 0.08416666666666667,
+      "verify_rate": 0.174375
+    },
+    {
+      "commit_count": 4188,
+      "conditional_ifr": 0.08572110792741165,
+      "coverage": 0.8725,
+      "defer_rate": 0.1275,
+      "if_count": 359,
+      "method": "R2 shuffled recovery",
+      "n": 4800,
+      "reads_per_decision": 0.41604166666666664,
+      "task_success": 0.3285416666666667,
+      "uif": 0.07479166666666667,
+      "verify_rate": 0.41604166666666664
+    },
+    {
+      "commit_count": 3963,
+      "conditional_ifr": 0.09260661115316679,
+      "coverage": 0.825625,
+      "defer_rate": 0.174375,
+      "if_count": 367,
+      "method": "Risk-only",
+      "n": 4800,
+      "reads_per_decision": 0.5875,
+      "task_success": 0.33,
+      "uif": 0.07645833333333334,
+      "verify_rate": 0.5875
+    },
+    {
+      "commit_count": 4430,
+      "conditional_ifr": 0.16297968397291196,
+      "coverage": 0.9229166666666667,
+      "defer_rate": 0.07708333333333334,
+      "if_count": 722,
+      "method": "Visible-context only",
+      "n": 4800,
+      "reads_per_decision": 0.09791666666666667,
+      "task_success": 0.32,
+      "uif": 0.15041666666666667,
+      "verify_rate": 0.09791666666666667
+    }
+  ],
+  "prediction_summary": [
+    {
+      "auprc": 0.7389818763230431,
+      "auroc": 0.9038666699601023,
+      "brier": 0.08476044918788071,
+      "ece": 0.09874323424395301,
+      "method": "Direct-IF + interactions",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.6616265278342752,
+      "auroc": 0.846412683961909,
+      "brier": 0.1103934876988527,
+      "ece": 0.11579033481963136,
+      "method": "Direct-IF Logistic",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.950798584150452,
+      "auroc": 0.9876846088339356,
+      "brier": 0.0427494789596994,
+      "ece": 0.04139702951976398,
+      "method": "Direct-IF MLP",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9011091847252267,
+      "auroc": 0.8133699639284179,
+      "brier": 0.1800592840938633,
+      "ece": 0.10758659113950625,
+      "method": "Metadata-only",
+      "n": 4800,
+      "positive_rate": 0.6491666666666667,
+      "target": "error"
+    },
+    {
+      "auprc": 0.29883041174199815,
+      "auroc": 0.7436201445347786,
+      "brier": 0.13467699760045423,
+      "ece": 0.08049434404125205,
+      "method": "Metadata-only",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9608916468969635,
+      "auroc": 0.8884571738701401,
+      "brier": 0.15997141497162615,
+      "ece": 0.16076242487349665,
+      "method": "Metadata-only",
+      "n": 3116,
+      "positive_rate": 0.7227214377406932,
+      "target": "recovery"
+    },
+    {
+      "auprc": 0.907853099467201,
+      "auroc": 0.9549663834311954,
+      "brier": 0.04011359622897736,
+      "ece": 0.03557230226058653,
+      "method": "Multi-task direct head",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9254633757152169,
+      "auroc": 0.9619731679087624,
+      "brier": 0.041035851108172476,
+      "ece": 0.0452380199294569,
+      "method": "Multi-task factorized",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.8959059076851887,
+      "auroc": 0.7810164532761718,
+      "brier": 0.19476984394576716,
+      "ece": 0.12158095393155055,
+      "method": "No arguments",
+      "n": 4800,
+      "positive_rate": 0.6491666666666667,
+      "target": "error"
+    },
+    {
+      "auprc": 0.7507033249971449,
+      "auroc": 0.9080508035983138,
+      "brier": 0.09033058862437397,
+      "ece": 0.06555139064200724,
+      "method": "No arguments",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9905472773944978,
+      "auroc": 0.9758409191829485,
+      "brier": 0.055260466053662055,
+      "ece": 0.042128665067224035,
+      "method": "No arguments",
+      "n": 3116,
+      "positive_rate": 0.7227214377406932,
+      "target": "recovery"
+    },
+    {
+      "auprc": 0.8933792765577483,
+      "auroc": 0.7692184846276516,
+      "brier": 0.2214296999230044,
+      "ece": 0.20023219867497938,
+      "method": "No tool identity",
+      "n": 4800,
+      "positive_rate": 0.6491666666666667,
+      "target": "error"
+    },
+    {
+      "auprc": 0.5779664718889945,
+      "auroc": 0.8641034327009937,
+      "brier": 0.1246645866021641,
+      "ece": 0.09950002164482415,
+      "method": "No tool identity",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9740399153686146,
+      "auroc": 0.9313645072692586,
+      "brier": 0.10809583735230727,
+      "ece": 0.07900564501853352,
+      "method": "No tool identity",
+      "n": 3116,
+      "positive_rate": 0.7227214377406932,
+      "target": "recovery"
+    },
+    {
+      "auprc": 0.934083812172404,
+      "auroc": 0.8439595345759683,
+      "brier": 0.15576499978551372,
+      "ece": 0.13635964950882717,
+      "method": "No uncertainty",
+      "n": 4800,
+      "positive_rate": 0.6491666666666667,
+      "target": "error"
+    },
+    {
+      "auprc": 0.826635993876616,
+      "auroc": 0.9450160907859079,
+      "brier": 0.0688796091580528,
+      "ece": 0.040999771476992804,
+      "method": "No uncertainty",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9968583524045287,
+      "auroc": 0.9917650360173673,
+      "brier": 0.03301513455706103,
+      "ece": 0.030318122611749182,
+      "method": "No uncertainty",
+      "n": 3116,
+      "positive_rate": 0.7227214377406932,
+      "target": "recovery"
+    },
+    {
+      "auprc": 0.9339377985552617,
+      "auroc": 0.8437194130973689,
+      "brier": 0.15586317505819475,
+      "ece": 0.1358492792771561,
+      "method": "R2",
+      "n": 4800,
+      "positive_rate": 0.6491666666666667,
+      "target": "error"
+    },
+    {
+      "auprc": 0.8257310508605431,
+      "auroc": 0.9459097292795845,
+      "brier": 0.06831851242038336,
+      "ece": 0.034977645535393176,
+      "method": "R2",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9966688980976475,
+      "auroc": 0.9913908830011183,
+      "brier": 0.032563827579672446,
+      "ece": 0.02914851092558022,
+      "method": "R2",
+      "n": 3116,
+      "positive_rate": 0.7227214377406932,
+      "target": "recovery"
+    },
+    {
+      "auprc": 0.3528981562109323,
+      "auroc": 0.7962751242095755,
+      "brier": 0.13078597456693336,
+      "ece": 0.051972194728726856,
+      "method": "R2 shuffled recovery",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9337324491595226,
+      "auroc": 0.8203695480560489,
+      "brier": 0.15127621899272295,
+      "ece": 0.05930982148174438,
+      "method": "R2 shuffled recovery",
+      "n": 3116,
+      "positive_rate": 0.7227214377406932,
+      "target": "recovery"
+    },
+    {
+      "auprc": 0.18087857500923632,
+      "auroc": 0.5488219498080398,
+      "brier": 0.4250353684318131,
+      "ece": 0.4160302064315024,
+      "method": "Risk-only",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.6385386103116049,
+      "auroc": 0.42667337990419535,
+      "brier": 0.3081279439416546,
+      "ece": 0.24061828775752084,
+      "method": "Visible-context only",
+      "n": 4800,
+      "positive_rate": 0.6491666666666667,
+      "target": "error"
+    },
+    {
+      "auprc": 0.30395076416320044,
+      "auroc": 0.7203161463038241,
+      "brier": 0.182568254790037,
+      "ece": 0.1677161093176847,
+      "method": "Visible-context only",
+      "n": 4800,
+      "positive_rate": 0.18,
+      "target": "if"
+    },
+    {
+      "auprc": 0.913623196058179,
+      "auroc": 0.8176893173146503,
+      "brier": 0.18360752121326637,
+      "ece": 0.1737296960867981,
+      "method": "Visible-context only",
+      "n": 3116,
+      "positive_rate": 0.7227214377406932,
+      "target": "recovery"
+    }
+  ],
+  "protocol": {
+    "family_scale": 36,
+    "seeds": [
+      11,
+      23,
+      37,
+      41,
+      53
+    ],
+    "selection": "development-only minimization of UIF subject to Risk-only success/read constraints",
+    "test": "held-out task families; selected threshold transferred without test tuning",
+    "training": "35 epochs, class-weighted BCE, identical family splits and online-visible inputs",
+    "verifier": "learned empirical CVOI selector for all core capacity comparisons"
+  }
+}

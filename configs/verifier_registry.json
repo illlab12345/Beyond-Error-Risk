@@ -1,0 +1,31 @@
+[
+  {
+    "name": "verify_booking_status",
+    "domain": "airline",
+    "tool_name": "get_booking",
+    "verifies": ["cancel_booking", "refund_booking", "rebook_to_alternative"],
+    "description": "Checks booking status, passenger identity, refund eligibility, and ticketing state before a booking mutation."
+  },
+  {
+    "name": "verify_alternative_flights",
+    "domain": "airline",
+    "tool_name": "search_alternative_flights",
+    "verifies": ["cancel_booking", "rebook_to_alternative"],
+    "description": "Checks whether a valid alternative flight exists before committing a cancellation or rebooking plan."
+  },
+  {
+    "name": "verify_order_status",
+    "domain": "retail",
+    "tool_name": "get_order",
+    "verifies": ["cancel_order", "update_shipping_address", "refund_order", "restore_order"],
+    "description": "Checks fulfillment, payment, item, and address state before an order mutation."
+  },
+  {
+    "name": "verify_inventory",
+    "domain": "retail",
+    "tool_name": "check_inventory",
+    "verifies": ["cancel_order", "restore_order"],
+    "description": "Checks whether inventory can absorb or undo a cancellation."
+  }
+]
+

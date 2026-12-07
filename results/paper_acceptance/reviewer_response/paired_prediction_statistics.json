@@ -1,0 +1,119 @@
+{
+  "comparisons": [
+    {
+      "ci95_delta_auprc": [
+        -0.22845874632866248,
+        -0.042287057223954094
+      ],
+      "ci95_delta_ece": [
+        -0.025115861220344194,
+        0.027885155452519954
+      ],
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_auprc": -0.12506753328990894,
+      "delta_ece": -0.006419383984370801,
+      "p_two_sided_auprc": 0.0009995002498750624,
+      "p_two_sided_ece": 0.9315342328835582,
+      "paired_rows": 4800,
+      "scheme": "family-cluster",
+      "target": "if"
+    },
+    {
+      "ci95_delta_auprc": [
+        -0.31285554206791877,
+        -0.010649326442669027
+      ],
+      "ci95_delta_ece": [
+        -0.023713454599119083,
+        0.039642808088105046
+      ],
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_auprc": -0.12506753328990894,
+      "delta_ece": -0.006419383984370801,
+      "p_two_sided_auprc": 0.01699150424787606,
+      "p_two_sided_ece": 0.6026986506746627,
+      "paired_rows": 4800,
+      "scheme": "hierarchical",
+      "target": "if"
+    },
+    {
+      "ci95_delta_auprc": [
+        -0.1645698016335465,
+        -0.02566380366835308
+      ],
+      "ci95_delta_ece": [
+        -0.014318947115715425,
+        0.029344257656218373
+      ],
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_auprc": -0.08212204860665795,
+      "delta_ece": -0.0005946567251933557,
+      "p_two_sided_auprc": 0.001999000499750125,
+      "p_two_sided_ece": 0.6666666666666666,
+      "paired_rows": 4800,
+      "scheme": "family-cluster",
+      "target": "if"
+    },
+    {
+      "ci95_delta_auprc": [
+        -0.25687725427394514,
+        -0.008703759397253208
+      ],
+      "ci95_delta_ece": [
+        -0.01717487344123869,
+        0.044274943481124505
+      ],
+      "comparison": "R2 vs Multi-task direct head",
+      "delta_auprc": -0.08212204860665795,
+      "delta_ece": -0.0005946567251933557,
+      "p_two_sided_auprc": 0.01199400299850075,
+      "p_two_sided_ece": 0.5507246376811594,
+      "paired_rows": 4800,
+      "scheme": "hierarchical",
+      "target": "if"
+    },
+    {
+      "ci95_delta_auprc": [
+        -0.004819893918072249,
+        0.05335765609726373
+      ],
+      "ci95_delta_ece": [
+        -0.0005017770887798673,
+        0.022931207268801275
+      ],
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_auprc": 0.01761027624801581,
+      "delta_ece": 0.009665717668870366,
+      "p_two_sided_auprc": 0.20389805097451275,
+      "p_two_sided_ece": 0.06896551724137931,
+      "paired_rows": 4800,
+      "scheme": "family-cluster",
+      "target": "if"
+    },
+    {
+      "ci95_delta_auprc": [
+        -0.012260767918239046,
+        0.08535920665396046
+      ],
+      "ci95_delta_ece": [
+        -0.002539861739263835,
+        0.0245245076985941
+      ],
+      "comparison": "Multi-task factorized vs Multi-task direct head",
+      "delta_auprc": 0.01761027624801581,
+      "delta_ece": 0.009665717668870366,
+      "p_two_sided_auprc": 0.33683158420789605,
+      "p_two_sided_ece": 0.15092453773113443,
+      "paired_rows": 4800,
+      "scheme": "hierarchical",
+      "target": "if"
+    }
+  ],
+  "protocol": {
+    "ece_bins": 10,
+    "family_cluster": "resample run-by-family clusters and recompute AUPRC/ECE",
+    "hierarchical": "resample run and family, then recompute AUPRC/ECE",
+    "pairing": "same run and unique decision",
+    "samples": 2000
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "budget_ci": [
+    {
+      "budget": 1,
+      "defer_rate": {
+        "ci95": [
+          0.6866666666666668,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "independent_seed_splits": 5,
+      "method": "Risk-only",
+      "reads_per_decision": {
+        "ci95": [
+          0.6877777777777778,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.22222222222222224,
+          0.22222222222222224
+        ],
+        "mean": 0.22222222222222224
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.10333333333333335,
+          0.11333333333333333
+        ],
+        "mean": 0.10777777777777778
+      }
+    },
+    {
+      "budget": 1,
+      "defer_rate": {
+        "ci95": [
+          0.5344444444444445,
+          0.5522222222222222
+        ],
+        "mean": 0.5444444444444445
+      },
+      "independent_seed_splits": 5,
+      "method": "R2",
+      "reads_per_decision": {
+        "ci95": [
+          0.5355555555555556,
+          0.5522222222222222
+        ],
+        "mean": 0.5444444444444445
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.22222222222222224,
+          0.22222222222222224
+        ],
+        "mean": 0.22222222222222224
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.06999999999999999,
+          0.08666666666666667
+        ],
+        "mean": 0.07777777777777777
+      }
+    },
+    {
+      "budget": 2,
+      "defer_rate": {
+        "ci95": [
+          0.6866666666666668,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "independent_seed_splits": 5,
+      "method": "Risk-only",
+      "reads_per_decision": {
+        "ci95": [
+          0.6877777777777778,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.4444444444444445,
+          0.4444444444444445
+        ],
+        "mean": 0.4444444444444445
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.08444444444444445,
+          0.09555555555555556
+        ],
+        "mean": 0.09
+      }
+    },
+    {
+      "budget": 2,
+      "defer_rate": {
+        "ci95": [
+          0.3866666666666667,
+          0.3988888888888889
+        ],
+        "mean": 0.39333333333333337
+      },
+      "independent_seed_splits": 5,
+      "method": "R2",
+      "reads_per_decision": {
+        "ci95": [
+          0.3877777777777778,
+          0.3988888888888889
+        ],
+        "mean": 0.39333333333333337
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.4444444444444445,
+          0.4444444444444445
+        ],
+        "mean": 0.4444444444444445
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.05,
+          0.061111111111111116
+        ],
+        "mean": 0.05555555555555556
+      }
+    },
+    {
+      "budget": 4,
+      "defer_rate": {
+        "ci95": [
+          0.6877777777777778,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "independent_seed_splits": 5,
+      "method": "Risk-only",
+      "reads_per_decision": {
+        "ci95": [
+          0.6866666666666668,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.7777777777777778,
+          0.7777777777777778
+        ],
+        "mean": 0.7777777777777778
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.06666666666666667,
+          0.07555555555555556
+        ],
+        "mean": 0.07111111111111111
+      }
+    },
+    {
+      "budget": 4,
+      "defer_rate": {
+        "ci95": [
+          0.10333333333333332,
+          0.14666666666666667
+        ],
+        "mean": 0.12666666666666665
+      },
+      "independent_seed_splits": 5,
+      "method": "R2",
+      "reads_per_decision": {
+        "ci95": [
+          0.10333333333333332,
+          0.14666666666666667
+        ],
+        "mean": 0.12666666666666665
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.7777777777777778,
+          0.7777777777777778
+        ],
+        "mean": 0.7777777777777778
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.03111111111111111,
+          0.07444444444444445
+        ],
+        "mean": 0.05111111111111111
+      }
+    },
+    {
+      "budget": 8,
+      "defer_rate": {
+        "ci95": [
+          0.6877777777777778,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "independent_seed_splits": 5,
+      "method": "Risk-only",
+      "reads_per_decision": {
+        "ci95": [
+          0.6866666666666668,
+          0.6966666666666667
+        ],
+        "mean": 0.6922222222222223
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.888888888888889,
+          0.888888888888889
+        ],
+        "mean": 0.888888888888889
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.05555555555555556,
+          0.06444444444444444
+        ],
+        "mean": 0.06
+      }
+    },
+    {
+      "budget": 8,
+      "defer_rate": {
+        "ci95": [
+          0.044444444444444446,
+          0.06
+        ],
+        "mean": 0.05111111111111111
+      },
+      "independent_seed_splits": 5,
+      "method": "R2",
+      "reads_per_decision": {
+        "ci95": [
+          0.044444444444444446,
+          0.06
+        ],
+        "mean": 0.05111111111111111
+      },
+      "recoverable_prevalence_among_errors": {
+        "ci95": [
+          0.888888888888889,
+          0.888888888888889
+        ],
+        "mean": 0.888888888888889
+      },
+      "task_success": {
+        "ci95": [
+          0.2,
+          0.2
+        ],
+        "mean": 0.2
+      },
+      "uif": {
+        "ci95": [
+          0.03333333333333333,
+          0.044444444444444446
+        ],
+        "mean": 0.04
+      }
+    }
+  ],
+  "budget_summary": [
+    {
+      "budget": 1,
+      "defer_rate": 0.6922222222222222,
+      "intervention_rate": 0.6922222222222222,
+      "method": "Risk-only",
+      "n": 900,
+      "reads_per_decision": 0.6922222222222222,
+      "recoverable_prevalence_among_errors": 0.2222222222222222,
+      "recovery_auprc": 0.9500450184770832,
+      "recovery_auroc": 0.9851897321428571,
+      "recovery_burden": 3.2093023255813953,
+      "recovery_ece": 0.027788602828843562,
+      "task_success": 0.2,
+      "uif": 0.10777777777777778
+    },
+    {
+      "budget": 1,
+      "defer_rate": 0.5444444444444444,
+      "intervention_rate": 0.5444444444444444,
+      "method": "R2",
+      "n": 900,
+      "reads_per_decision": 0.5444444444444444,
+      "recoverable_prevalence_among_errors": 0.2222222222222222,
+      "recovery_auprc": 0.9500450184770832,
+      "recovery_auroc": 0.9851897321428571,
+      "recovery_burden": 1.3423423423423424,
+      "recovery_ece": 0.027788602828843562,
+      "task_success": 0.2,
+      "uif": 0.07777777777777778
+    },
+    {
+      "budget": 2,
+      "defer_rate": 0.6922222222222222,
+      "intervention_rate": 0.6922222222222222,
+      "method": "Risk-only",
+      "n": 900,
+      "reads_per_decision": 0.6922222222222222,
+      "recoverable_prevalence_among_errors": 0.4444444444444444,
+      "recovery_auprc": 0.9885024722439804,
+      "recovery_auroc": 0.990171875,
+      "recovery_burden": 3.2093023255813953,
+      "recovery_ece": 0.0446655764238469,
+      "task_success": 0.2,
+      "uif": 0.09
+    },
+    {
+      "budget": 2,
+      "defer_rate": 0.3933333333333333,
+      "intervention_rate": 0.3933333333333333,
+      "method": "R2",
+      "n": 900,
+      "reads_per_decision": 0.3933333333333333,
+      "recoverable_prevalence_among_errors": 0.4444444444444444,
+      "recovery_auprc": 0.9885024722439804,
+      "recovery_auroc": 0.990171875,
+      "recovery_burden": 1.6994535519125684,
+      "recovery_ece": 0.0446655764238469,
+      "task_success": 0.2,
+      "uif": 0.05555555555555555
+    },
+    {
+      "budget": 4,
+      "defer_rate": 0.6922222222222222,
+      "intervention_rate": 0.6922222222222222,
+      "method": "Risk-only",
+      "n": 900,
+      "reads_per_decision": 0.6922222222222222,
+      "recoverable_prevalence_among_errors": 0.7777777777777778,
+      "recovery_auprc": 0.9993253567181185,
+      "recovery_auroc": 0.9975892857142857,
+      "recovery_burden": 3.2093023255813953,
+      "recovery_ece": 0.0368417894159415,
+      "task_success": 0.2,
+      "uif": 0.07111111111111111
+    },
+    {
+      "budget": 4,
+      "defer_rate": 0.12666666666666668,
+      "intervention_rate": 0.12666666666666668,
+      "method": "R2",
+      "n": 900,
+      "reads_per_decision": 0.12666666666666668,
+      "recoverable_prevalence_among_errors": 0.7777777777777778,
+      "recovery_auprc": 0.9993253567181185,
+      "recovery_auroc": 0.9975892857142857,
+      "recovery_burden": 2.4832214765100673,
+      "recovery_ece": 0.0368417894159415,
+      "task_success": 0.2,
+      "uif": 0.051111111111111114
+    },
+    {
+      "budget": 8,
+      "defer_rate": 0.6922222222222222,
+      "intervention_rate": 0.6922222222222222,
+      "method": "Risk-only",
+      "n": 900,
+      "reads_per_decision": 0.6922222222222222,
+      "recoverable_prevalence_among_errors": 0.8888888888888888,
+      "recovery_auprc": 0.9992962303568934,
+      "recovery_auroc": 0.9940625,
+      "recovery_burden": 3.2093023255813953,
+      "recovery_ece": 0.0482634130346313,
+      "task_success": 0.2,
+      "uif": 0.06
+    },
+    {
+      "budget": 8,
+      "defer_rate": 0.051111111111111114,
+      "intervention_rate": 0.051111111111111114,
+      "method": "R2",
+      "n": 900,
+      "reads_per_decision": 0.051111111111111114,
+      "recoverable_prevalence_among_errors": 0.8888888888888888,
+      "recovery_auprc": 0.9992962303568934,
+      "recovery_auroc": 0.9940625,
+      "recovery_burden": 2.6786833855799372,
+      "recovery_ece": 0.0482634130346313,
+      "task_success": 0.2,
+      "uif": 0.04
+    }
+  ],
+  "counts": {
+    "error_decisions": 800,
+    "families": 100,
+    "unique_decisions": 1000
+  },
+  "length_distribution": [
+    {
+      "decisions": 80,
+      "domain": "airline",
+      "length_bin": "1"
+    },
+    {
+      "decisions": 80,
+      "domain": "airline",
+      "length_bin": "2"
+    },
+    {
+      "decisions": 80,
+      "domain": "airline",
+      "length_bin": "3"
+    },
+    {
+      "decisions": 64,
+      "domain": "airline",
+      "length_bin": "4"
+    },
+    {
+      "decisions": 56,
+      "domain": "airline",
+      "length_bin": ">4"
+    },
+    {
+      "decisions": 40,
+      "domain": "airline",
+      "length_bin": "No legal"
+    },
+    {
+      "decisions": 80,
+      "domain": "retail",
+      "length_bin": "1"
+    },
+    {
+      "decisions": 80,
+      "domain": "retail",
+      "length_bin": "2"
+    },
+    {
+      "decisions": 80,
+      "domain": "retail",
+      "length_bin": "3"
+    },
+    {
+      "decisions": 56,
+      "domain": "retail",
+      "length_bin": "4"
+    },
+    {
+      "decisions": 64,
+      "domain": "retail",
+      "length_bin": ">4"
+    },
+    {
+      "decisions": 40,
+      "domain": "retail",
+      "length_bin": "No legal"
+    }
+  ],
+  "protocol": {
+    "budgets": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "label_input_exclusion": "minimum recovery length and graph state are excluded from model features",
+    "oracle": "complete BFS over a finite legal recovery graph",
+    "per_budget_selection": "both controllers use the same development split; R2 thresholds are reselected independently for each B under the same constraints",
+    "per_budget_training": "recoverability labels and the recovery predictor are recomputed for each B",
+    "seeds": [
+      11,
+      23,
+      37,
+      41,
+      53
+    ],
+    "selection": "a fixed Risk-only rate-0.70 point defines development UIF/success caps; every method, including Risk-only, then minimizes reads over the same rate grid under those caps",
+    "uncertainty": "95% bootstrap confidence intervals over independent seed-level family splits"
+  }
+}

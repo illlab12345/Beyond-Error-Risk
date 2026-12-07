@@ -1,0 +1,52 @@
+{
+  "acceptance_checks": {
+    "feasible_only_reads_true_below_shuffle": true,
+    "feasible_only_success_noninferior_0.01": true,
+    "feasible_only_uif_noninferior_0.005": false,
+    "true_feasibility_above_shuffled_ci": true
+  },
+  "feasible_only_paired_true_vs_permutation": {
+    "bootstrap_samples": 2000,
+    "ci95_delta_defer_rate": [
+      0.0009358723958333362,
+      0.010908792650918637
+    ],
+    "ci95_delta_reads_per_decision": [
+      -0.2976033834586466,
+      -0.2380291005291005
+    ],
+    "ci95_delta_task_success": [
+      0.001132605820105827,
+      0.005100859788359796
+    ],
+    "ci95_delta_uif": [
+      0.002943121693121693,
+      0.007323717948717948
+    ],
+    "ci95_delta_utility": [
+      -0.05109161543715847,
+      0.004666918682795707
+    ],
+    "delta_defer_rate": 0.005910852713178297,
+    "delta_reads_per_decision": -0.26800710594315247,
+    "delta_task_success": 0.003100775193798457,
+    "delta_uif": 0.005095284237726098,
+    "delta_utility": -0.02263000645994832,
+    "paired_family_clusters": 774
+  },
+  "protocol": {
+    "fallback_inclusive_results": "recoverability_permutation.json",
+    "feasibility_unit": "seed-permutation development selection",
+    "feasible_only_pairing": "test deltas retained only when the shuffled controller satisfies the pre-defined development UIF and success constraints"
+  },
+  "shuffled_feasibility_ci95": [
+    0.448,
+    0.584
+  ],
+  "shuffled_feasibility_rate": 0.516,
+  "shuffled_feasible_runs": 129,
+  "shuffled_total_runs": 250,
+  "true_recovery_feasibility_rate": 1.0,
+  "true_recovery_feasible_runs": 5,
+  "true_recovery_total_runs": 5
+}

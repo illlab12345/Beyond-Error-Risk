@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using R2-CTRL."
+type: software
+title: "R2-CTRL: Bounded Recoverability for Selective Control of Stateful Tool Actions"
+version: 0.1.0
+repository-code: "https://github.com/illlab12345/Beyond-Error-Risk"
+license: MIT
+authors:
+  - family-names: Wang
+    given-names: Haozengran
+  - family-names: Xin
+    given-names: Qinshuqiao
+  - family-names: Yao
+    given-names: Shunyu
+  - family-names: Sun
+    given-names: Wanxuan
+abstract: "Code and archived evidence for Beyond Error Risk: Bounded Recoverability for Selective Control of Stateful Tool Actions."
+# Author list transcribed from the supplied paper review response.
+# Add DOI and final conference metadata when available.

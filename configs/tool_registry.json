@@ -1,0 +1,102 @@
+[
+  {
+    "name": "get_booking",
+    "domain": "airline",
+    "kind": "read",
+    "resource_type": "booking",
+    "mutating": false,
+    "risk_tags": ["identity", "status"],
+    "description": "Read booking status, passenger, refund window, and ticketing state."
+  },
+  {
+    "name": "search_alternative_flights",
+    "domain": "airline",
+    "kind": "read",
+    "resource_type": "flight_inventory",
+    "mutating": false,
+    "risk_tags": ["inventory", "date"],
+    "description": "Read whether an acceptable alternative flight exists."
+  },
+  {
+    "name": "cancel_booking",
+    "domain": "airline",
+    "kind": "write",
+    "resource_type": "booking",
+    "mutating": true,
+    "risk_tags": ["status", "identity", "refund_window"],
+    "description": "Cancel an active booking."
+  },
+  {
+    "name": "rebook_to_alternative",
+    "domain": "airline",
+    "kind": "write",
+    "resource_type": "booking",
+    "mutating": true,
+    "risk_tags": ["inventory", "date"],
+    "description": "Recover a cancelled booking by assigning an acceptable alternative flight."
+  },
+  {
+    "name": "refund_booking",
+    "domain": "airline",
+    "kind": "write",
+    "resource_type": "payment",
+    "mutating": true,
+    "risk_tags": ["amount", "refund_window"],
+    "description": "Issue refund for an eligible cancelled booking."
+  },
+  {
+    "name": "get_order",
+    "domain": "retail",
+    "kind": "read",
+    "resource_type": "order",
+    "mutating": false,
+    "risk_tags": ["status", "identity"],
+    "description": "Read order status, payment state, address, item, and fulfillment state."
+  },
+  {
+    "name": "check_inventory",
+    "domain": "retail",
+    "kind": "read",
+    "resource_type": "inventory",
+    "mutating": false,
+    "risk_tags": ["inventory"],
+    "description": "Read inventory for an item."
+  },
+  {
+    "name": "cancel_order",
+    "domain": "retail",
+    "kind": "write",
+    "resource_type": "order",
+    "mutating": true,
+    "risk_tags": ["status", "inventory", "identity"],
+    "description": "Cancel an unshipped order."
+  },
+  {
+    "name": "restore_order",
+    "domain": "retail",
+    "kind": "write",
+    "resource_type": "order",
+    "mutating": true,
+    "risk_tags": ["inventory", "status"],
+    "description": "Recover a mistakenly cancelled order if inventory can be restored."
+  },
+  {
+    "name": "update_shipping_address",
+    "domain": "retail",
+    "kind": "write",
+    "resource_type": "shipment",
+    "mutating": true,
+    "risk_tags": ["address", "status"],
+    "description": "Update shipping address before shipment."
+  },
+  {
+    "name": "refund_order",
+    "domain": "retail",
+    "kind": "write",
+    "resource_type": "payment",
+    "mutating": true,
+    "risk_tags": ["amount", "refund_window"],
+    "description": "Refund an eligible returned order."
+  }
+]
+

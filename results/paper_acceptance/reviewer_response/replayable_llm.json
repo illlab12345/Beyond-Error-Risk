@@ -1,0 +1,268 @@
+{
+  "base_agent_error_summary": [
+    {
+      "base_agent_model": "deepseek/deepseek-chat",
+      "critical_rate": 0.3269230769230769,
+      "decisions": 52,
+      "domain": "airline",
+      "error_rate": 0.5961538461538461,
+      "irrecoverable_failure_rate": 0.36538461538461536,
+      "recoverable_rate_among_errors": 0.3870967741935484
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-chat",
+      "critical_rate": 0.16666666666666666,
+      "decisions": 48,
+      "domain": "retail",
+      "error_rate": 0.6666666666666666,
+      "irrecoverable_failure_rate": 0.16666666666666666,
+      "recoverable_rate_among_errors": 0.75
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-reasoner",
+      "critical_rate": 0.3269230769230769,
+      "decisions": 52,
+      "domain": "airline",
+      "error_rate": 0.5961538461538461,
+      "irrecoverable_failure_rate": 0.36538461538461536,
+      "recoverable_rate_among_errors": 0.3870967741935484
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-reasoner",
+      "critical_rate": 0.16666666666666666,
+      "decisions": 48,
+      "domain": "retail",
+      "error_rate": 0.6666666666666666,
+      "irrecoverable_failure_rate": 0.16666666666666666,
+      "recoverable_rate_among_errors": 0.75
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-v4-flash",
+      "critical_rate": 0.3076923076923077,
+      "decisions": 52,
+      "domain": "airline",
+      "error_rate": 0.5384615384615384,
+      "irrecoverable_failure_rate": 0.3269230769230769,
+      "recoverable_rate_among_errors": 0.39285714285714285
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-v4-flash",
+      "critical_rate": 0.14583333333333334,
+      "decisions": 48,
+      "domain": "retail",
+      "error_rate": 0.6666666666666666,
+      "irrecoverable_failure_rate": 0.16666666666666666,
+      "recoverable_rate_among_errors": 0.75
+    }
+  ],
+  "counts": {
+    "collected_unique_decisions": 300,
+    "crossfit_runs": 6,
+    "domains": {
+      "airline": 156,
+      "retail": 144
+    },
+    "evaluated_unique_decisions": 300,
+    "models": {
+      "deepseek/deepseek-chat": 100,
+      "deepseek/deepseek-reasoner": 100,
+      "deepseek/deepseek-v4-flash": 100
+    },
+    "oracle_replay_mismatches": 0,
+    "run_level_policy_rows": 900
+  },
+  "policy_summary": [
+    {
+      "base_agent_model": "deepseek/deepseek-chat",
+      "commit_count": 84,
+      "conditional_ifr": 0.14285714285714285,
+      "coverage": 0.84,
+      "defer_rate": 0.16,
+      "if_count": 12,
+      "method": "Direct-IF MLP",
+      "n": 100,
+      "reads_per_decision": 0.24,
+      "task_success": 0.36,
+      "uif": 0.12,
+      "verify_rate": 0.24
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-reasoner",
+      "commit_count": 83,
+      "conditional_ifr": 0.14457831325301204,
+      "coverage": 0.83,
+      "defer_rate": 0.17,
+      "if_count": 12,
+      "method": "Direct-IF MLP",
+      "n": 100,
+      "reads_per_decision": 0.25,
+      "task_success": 0.35,
+      "uif": 0.12,
+      "verify_rate": 0.25
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-v4-flash",
+      "commit_count": 84,
+      "conditional_ifr": 0.13095238095238096,
+      "coverage": 0.84,
+      "defer_rate": 0.16,
+      "if_count": 11,
+      "method": "Direct-IF MLP",
+      "n": 100,
+      "reads_per_decision": 0.24,
+      "task_success": 0.38,
+      "uif": 0.11,
+      "verify_rate": 0.24
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-chat",
+      "commit_count": 82,
+      "conditional_ifr": 0.17073170731707318,
+      "coverage": 0.82,
+      "defer_rate": 0.18,
+      "if_count": 14,
+      "method": "R2",
+      "n": 100,
+      "reads_per_decision": 0.26,
+      "task_success": 0.33,
+      "uif": 0.14,
+      "verify_rate": 0.26
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-reasoner",
+      "commit_count": 81,
+      "conditional_ifr": 0.1728395061728395,
+      "coverage": 0.81,
+      "defer_rate": 0.19,
+      "if_count": 14,
+      "method": "R2",
+      "n": 100,
+      "reads_per_decision": 0.28,
+      "task_success": 0.32,
+      "uif": 0.14,
+      "verify_rate": 0.28
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-v4-flash",
+      "commit_count": 83,
+      "conditional_ifr": 0.1566265060240964,
+      "coverage": 0.83,
+      "defer_rate": 0.17,
+      "if_count": 13,
+      "method": "R2",
+      "n": 100,
+      "reads_per_decision": 0.25,
+      "task_success": 0.36,
+      "uif": 0.13,
+      "verify_rate": 0.25
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-chat",
+      "commit_count": 79,
+      "conditional_ifr": 0.17721518987341772,
+      "coverage": 0.79,
+      "defer_rate": 0.21,
+      "if_count": 14,
+      "method": "Risk-only",
+      "n": 100,
+      "reads_per_decision": 0.71,
+      "task_success": 0.33,
+      "uif": 0.14,
+      "verify_rate": 0.71
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-reasoner",
+      "commit_count": 76,
+      "conditional_ifr": 0.18421052631578946,
+      "coverage": 0.76,
+      "defer_rate": 0.24,
+      "if_count": 14,
+      "method": "Risk-only",
+      "n": 100,
+      "reads_per_decision": 0.75,
+      "task_success": 0.3,
+      "uif": 0.14,
+      "verify_rate": 0.75
+    },
+    {
+      "base_agent_model": "deepseek/deepseek-v4-flash",
+      "commit_count": 78,
+      "conditional_ifr": 0.16666666666666666,
+      "coverage": 0.78,
+      "defer_rate": 0.22,
+      "if_count": 13,
+      "method": "Risk-only",
+      "n": 100,
+      "reads_per_decision": 0.71,
+      "task_success": 0.34,
+      "uif": 0.13,
+      "verify_rate": 0.71
+    }
+  ],
+  "prediction_summary": [
+    {
+      "auprc": 0.9936820492594406,
+      "auroc": 0.9979380262328885,
+      "brier": 0.009469544104775568,
+      "ece": 0.01180751815814549,
+      "method": "Direct-IF MLP",
+      "n": 300,
+      "positive_rate": 0.2633333333333333,
+      "target": "if"
+    },
+    {
+      "auprc": 0.8547679365099099,
+      "auroc": 0.9508562918838421,
+      "brier": 0.08354602449328533,
+      "ece": 0.05612224044656431,
+      "method": "R2",
+      "n": 300,
+      "positive_rate": 0.2633333333333333,
+      "target": "if"
+    },
+    {
+      "auprc": 0.9059124227803779,
+      "auroc": 0.8300792303338993,
+      "brier": 0.16491401900836916,
+      "ece": 0.16542235842136813,
+      "method": "R2-error-head",
+      "n": 300,
+      "positive_rate": 0.62,
+      "target": "error"
+    },
+    {
+      "auprc": 0.9984979174975868,
+      "auroc": 0.9978705784928428,
+      "brier": 0.025009066765518555,
+      "ece": 0.05568928907391685,
+      "method": "R2-recovery-head",
+      "n": 186,
+      "positive_rate": 0.5752688172043011,
+      "target": "recovery"
+    },
+    {
+      "auprc": 0.24416182740300957,
+      "auroc": 0.5057563434331863,
+      "brier": 0.3942750637121742,
+      "ece": 0.3644471223921109,
+      "method": "Risk-only",
+      "n": 300,
+      "positive_rate": 0.2633333333333333,
+      "target": "if"
+    }
+  ],
+  "protocol": {
+    "action_space": "constrained to deduplicated candidate tool calls; not unrestricted end-to-end rollout",
+    "oracle": "policy checker plus complete bounded BFS at B=4 on saved pre-action state",
+    "pairing": "same 100 scenario prompts offered to each model",
+    "selection": "development families only; deterministic cross-fitting assigns every LLM action to one run where its family is held out",
+    "source": "three real DeepSeek model variants selecting actions in cloneable toy states",
+    "training": "controller trained only on controlled train families"
+  },
+  "support": {
+    "collected_candidate_tool_coverage": 1.0,
+    "evaluated_candidate_tool_coverage": 1.0,
+    "mean_feature_support": 0.948713296522119,
+    "verifier_availability": 1.0
+  }
+}

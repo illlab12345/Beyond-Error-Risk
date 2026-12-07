@@ -1,0 +1,84 @@
+{
+  "acceptance_checks": {
+    "llm_external_validity": {
+      "multitask_factorized_uif_not_worse_by_0.005": true,
+      "r2_reads_not_higher_than_direct": false,
+      "r2_uif_not_worse_than_direct_by_0.005": true
+    },
+    "recoverability_permutation": {
+      "matched_safety_efficiency_pass": true,
+      "reads_true_below_shuffle_ci": true,
+      "success_not_worse_by_more_than_0.01": true,
+      "uif_not_worse_by_more_than_0.005": true,
+      "utility_true_above_shuffle_ci": false
+    }
+  },
+  "key_results": {
+    "llm_r2_vs_direct": {
+      "ci95_delta_defer_rate": [
+        0.0,
+        0.04583333333333334
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.1875,
+        0.04583333333333334
+      ],
+      "ci95_delta_task_success": [
+        0.0,
+        0.0
+      ],
+      "ci95_delta_uif": [
+        -0.025,
+        0.0
+      ],
+      "comparison": "R2 vs Direct-IF MLP",
+      "delta_defer_rate": 0.02083333333333333,
+      "delta_reads_per_decision": -0.04166666666666667,
+      "delta_task_success": 0.0,
+      "delta_uif": -0.008333333333333331,
+      "families": 5
+    },
+    "long_horizon": null,
+    "permutation": {
+      "bootstrap_samples": 2000,
+      "ci95_delta_defer_rate": [
+        0.005254166666666668,
+        0.011375000000000003
+      ],
+      "ci95_delta_reads_per_decision": [
+        -0.27590000000000003,
+        -0.243225
+      ],
+      "ci95_delta_task_success": [
+        0.002741666666666675,
+        0.006125000000000007
+      ],
+      "ci95_delta_uif": [
+        0.0020833333333333333,
+        0.004375
+      ],
+      "ci95_delta_utility": [
+        -0.013533958333333335,
+        0.016146874999999988
+      ],
+      "delta_defer_rate": 0.008258333333333335,
+      "delta_reads_per_decision": -0.25906666666666667,
+      "delta_task_success": 0.004416666666666675,
+      "delta_uif": 0.0031999999999999997,
+      "delta_utility": 0.0018866666666666595,
+      "paired_family_clusters": 1500
+    }
+  },
+  "protocol": {
+    "bootstrap_samples": 2000,
+    "permutations": 50,
+    "seeds": [
+      11,
+      23,
+      37,
+      41,
+      53
+    ],
+    "selection": "development-only matched-safety selection"
+  }
+}
